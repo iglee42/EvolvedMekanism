@@ -2,7 +2,7 @@
   "type": "mekanism:rotary",
   "chemical_input": {
     "amount": 1,
-    "chemical": "evolvedmekanism:nitrogen"
+    "tag": "c:nitrogen"
   },
   "chemical_output": {
     "amount": 1,

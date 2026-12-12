@@ -28,5 +28,6 @@ public class EMChemicalTags extends TagsProvider<Chemical> {
         tag(EMDatagenTags.chemical("mekanism", "better_gold")).add(EMChemicals.BETTER_GOLD.getKey());
         tag(EMDatagenTags.chemical("mekanism", "plaslitherite")).add(EMChemicals.PLASLITHERITE.getKey());
         tag(EMDatagenTags.chemical(EvolvedMekanism.MODID, "gaseous")).add(EMChemicals.NITROGEN.getKey(), EMChemicals.CRYONOCTIS.getKey());
+        tag(EMDatagenTags.cChemical("nitrogen")).add(EMChemicals.NITROGEN.getKey());
     }
 }
