@@ -387,10 +387,10 @@ public class EMRecipeProvider extends RecipeProvider {
         ItemStackToChemicalRecipeBuilder.oxidizing(IngredientCreatorAccess.item().from(Items.PITCHER_PLANT), new ChemicalStack(EMChemicals.NITROGEN, 250))
                 .build(output, EvolvedMekanism.rl("processing/noctis_rozuli/nitrogen"));
         ChemicalDissolutionRecipeBuilder.dissolution(IngredientCreatorAccess.item().from(EMDatagenTags.cItem("gems/noctis_rozuli")),
-                IngredientCreatorAccess.chemicalStack().fromHolder(EMChemicals.NITROGEN, 1), new ChemicalStack(EMChemicals.CRYONOCTIS, 1000), true)
+                IngredientCreatorAccess.chemicalStack().from(EMDatagenTags.cChemical("nitrogen"), 1), new ChemicalStack(EMChemicals.CRYONOCTIS, 1000), true)
                 .build(output, EvolvedMekanism.rl("processing/noctis_rozuli/cryonoctis"));
         ChemicalDissolutionRecipeBuilder.dissolution(IngredientCreatorAccess.item().from(EMDatagenTags.cItem("storage_blocks/noctis_rozuli")),
-                IngredientCreatorAccess.chemicalStack().fromHolder(EMChemicals.NITROGEN, 9), new ChemicalStack(EMChemicals.CRYONOCTIS, 9000), true)
+                IngredientCreatorAccess.chemicalStack().from(EMDatagenTags.cChemical("nitrogen"), 9), new ChemicalStack(EMChemicals.CRYONOCTIS, 9000), true)
                 .build(output, EvolvedMekanism.rl("processing/noctis_rozuli/cryonoctis_from_block"));
 
         addDimOreProcessing(output, "osmium", MekanismItems.PROCESSED_RESOURCES.get(ResourceType.INGOT, PrimaryResource.OSMIUM), EMDatagenTags.cItem("raw_materials/osmium"));
@@ -601,7 +601,7 @@ public class EMRecipeProvider extends RecipeProvider {
 
         RotaryRecipeBuilder.rotary(
                 IngredientCreatorAccess.fluid().from(EMDatagenTags.cFluid("nitrogen"), 1),
-                IngredientCreatorAccess.chemicalStack().fromHolder(EMChemicals.NITROGEN, 1),
+                IngredientCreatorAccess.chemicalStack().from(EMDatagenTags.cChemical("nitrogen"), 1),
                 new ChemicalStack(EMChemicals.NITROGEN, 1),
                 EMFluids.NITROGEN.asStack(1)
         ).build(output, EvolvedMekanism.rl("rotary/nitrogen"));
