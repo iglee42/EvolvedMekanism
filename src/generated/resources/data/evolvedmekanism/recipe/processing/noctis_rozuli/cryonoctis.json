@@ -2,7 +2,7 @@
   "type": "mekanism:dissolution",
   "chemical_input": {
     "amount": 1,
-    "chemical": "evolvedmekanism:nitrogen"
+    "tag": "c:nitrogen"
   },
   "item_input": {
     "count": 1,

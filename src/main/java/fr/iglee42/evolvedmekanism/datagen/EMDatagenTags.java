@@ -43,4 +43,8 @@ public final class EMDatagenTags {
     public static TagKey<Chemical> chemical(String namespace, String path) {
         return TagKey.create(MekanismAPI.CHEMICAL_REGISTRY_NAME, ResourceLocation.fromNamespaceAndPath(namespace, path));
     }
+
+    public static TagKey<Chemical> cChemical(String path) {
+        return chemical("c", path);
+    }
 }
