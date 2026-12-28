@@ -23,7 +23,7 @@ public class PlayerFallFlyingMixin {
         }
         ItemStack curios = CuriosHelper.findElytra(player);
         if (!curios.isEmpty() && curios.canElytraFly(player)) {
-            CuriosHelper.startFallFlying(player);
+            player.startFallFlying();
             cir.setReturnValue(true);
         }
     }
