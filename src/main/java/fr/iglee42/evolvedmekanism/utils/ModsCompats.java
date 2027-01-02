@@ -20,7 +20,7 @@ public enum ModsCompats {
     CURIOS("curios.LivingEntityElytraMixin", "curios.PlayerFallFlyingMixin", "curios.HumanoidArmorLayerMixin",
             "curios.LocalPlayerFallFlyingMixin", "curios.ElytraLayerMixin", "curios.MekanismItemContainerMixin",
             "curios.PortableQIODashboardContainerMixin", "curios.PacketPortableTeleporterTeleportMixin",
-            "curios.PacketSetItemFrequencyMixin", "curios.PacketItemGuiInteractMixin");
+            "curios.PacketSetItemFrequencyMixin", "curios.PacketItemGuiInteractMixin", "curios.PacketItemButtonPressMixin");
     private final String[] mixinClasses;
 
     ModsCompats(String... mixinClasses) {
